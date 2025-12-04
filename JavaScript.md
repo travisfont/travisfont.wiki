@@ -1,3 +1,13 @@
+# JavaScript
+
+# JSON Web Tokens (JWT)
+- Web Dev Simplified - [**What Is JWT and Why Should You Use JWT**](https://www.youtube.com/watch?v=7Q17ubqLfaM) (2019)
+
+
+## React
+-  Code Bootcamp - [**Every React Concept Explained in 12 Minutes**](https://www.youtube.com/watch?v=wIyHSOugGGw) (2024)
+
+
 ## Express
 
 - Web Dev Simplified - [**Learn Express Middleware In 14 Minutes**](https://www.youtube.com/watch?v=lY6icfhap2o) (2020)
