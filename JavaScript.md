@@ -19,4 +19,5 @@
 - [**Morgan**](https://github.com/expressjs/morgan) (Logging)
 
 ### Continuation Function
+- [**The Middleware Continuation Function**](https://github.com/travisfont/travisfont/blob/master/Code/JavaScript/Express/Middleware%20Continuation%20Function.md)
 - [**Post-Next (Deferred) Logging Middleware**](https://github.com/travisfont/travisfont/blob/master/Code/JavaScript/Express/Post-Next%20Logging%20Middleware.md)
