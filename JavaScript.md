@@ -15,6 +15,12 @@
 ## Slice Function
 - Learning Functional Programming with JavaScript ES6+ (Shaun Wassel) - [**Preventing mutation with the slice() function**](https://www.linkedin.com/learning/learning-functional-programming-with-javascript-es6-plus-24300838/preventing-mutation-with-the-slice-function) (2025)
 
+## Sort Function
+- Learning Functional Programming with JavaScript ES6+ (Shaun Wassel) - **Using the sort() function**
+
+## Reduce Function
+- Learning Functional Programming with JavaScript ES6+ (Shaun Wassel) - **Using the reduce() function**
+
 # Objects
 - W3Schools - [Object Methods and Properties](https://www.w3schools.com/jsref/jsref_obj_object.asp)
 
