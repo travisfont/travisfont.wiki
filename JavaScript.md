@@ -1,9 +1,19 @@
 # Array
 
 ## Map Function
+- Learning Functional Programming with JavaScript ES6+ (Shaun Wassel) - [**Using the map() function**](https://www.linkedin.com/learning/learning-functional-programming-with-javascript-es6-plus-24300838/using-the-map-function) (2025)
 
-- Learning Functional Programming with JavaScript ES6+ (Shaun Wassel) - [**Using the map() function**](https://www.linkedin.com/learning/learning-functional-programming-with-javascript-es6-plus-24300838/using-the-map-function?autoplay=true&resume=false) (2025)
+## Filter Function
+- Learning Functional Programming with JavaScript ES6+ (Shaun Wassel) - **Using the filter() function** (2025)
 
+## Every Function
+- Learning Functional Programming with JavaScript ES6+ (Shaun Wassel) - [**Using the every() and some() function**](https://www.linkedin.com/learning/learning-functional-programming-with-javascript-es6-plus-24300838/using-the-every-and-some-functions) (2025)
+
+## Some Function
+- Learning Functional Programming with JavaScript ES6+ (Shaun Wassel) - [**Using the every() and some() function**](https://www.linkedin.com/learning/learning-functional-programming-with-javascript-es6-plus-24300838/using-the-every-and-some-functions) (2025)
+
+## Slice Function
+- Learning Functional Programming with JavaScript ES6+ (Shaun Wassel) - **###** (2025)
 
 # Objects
 - W3Schools - [Object Methods and Properties](https://www.w3schools.com/jsref/jsref_obj_object.asp)
