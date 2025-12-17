@@ -20,7 +20,7 @@
 - Learning Functional Programming with JavaScript ES6+ (Shaun Wassel) - [**Using the sort() function**](https://www.linkedin.com/learning/learning-functional-programming-with-javascript-es6-plus-24300838/using-the-sort-function) (2025)
 
 ## Reduce Function
-- Learning Functional Programming with JavaScript ES6+ (Shaun Wassel) - **Using the reduce() function** (2025)
+- Learning Functional Programming with JavaScript ES6+ (Shaun Wassel) - [**Using the reduce() function**](https://www.linkedin.com/learning/learning-functional-programming-with-javascript-es6-plus-24300838/using-the-reduce-function) (2025)
 
 # Objects
 - W3Schools - [Object Methods and Properties](https://www.w3schools.com/jsref/jsref_obj_object.asp)
