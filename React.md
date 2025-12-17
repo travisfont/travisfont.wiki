@@ -1,4 +1,4 @@
-#React
+# React
 -  Code Bootcamp - [**Every React Concept Explained in 12 Minutes**](https://www.youtube.com/watch?v=wIyHSOugGGw) (2024)
 
 ## Components
