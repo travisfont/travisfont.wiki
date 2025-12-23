@@ -1,8 +1,34 @@
+# Global Functions
+
+## parseInt() / parseFloat() – convert strings to numbers
+## Number() – convert values to numbers
+## String() – convert to string
+## isNaN() – check if value is “Not a Number”
+## eval() – executes a string as JS (⚠️ avoid in real apps)
+## encodeURI() / decodeURI() – URL encoding
+
 # String
 
 - MDN - [**includes()**](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/includes)
+- length – string size
+- indexOf() – find position of text
+- slice() / substring() – extract parts
+- replace() – replace text
+- toUpperCase() / toLowerCase()
+- trim() – remove whitespace
+- split() – turn string into array
+
+## Regular Expressions (Regex)
+- Regex Metacharacters
 
 # Array
+
+- push() / pop() – add/remove end
+- shift() / unshift() – add/remove start
+- splice() – modify array
+- join() – array → string
+- sort() – sort values
+- indexOf() – find position
 
 ## Map Function
 - Learning Functional Programming with JavaScript ES6+ (Shaun Wassel) - [**Using the map() function**](https://www.linkedin.com/learning/learning-functional-programming-with-javascript-es6-plus-24300838/using-the-map-function) (2025)
@@ -33,6 +59,20 @@
 # Functions
 - W3Schools - [Function Object Methods & Properties](https://www.w3schools.com/jsref/jsref_obj_function.asp)
 
+# Date Functions
 
+- new Date()
+- getFullYear()
+- getMonth()
+- getDate()
+- getHours(), getMinutes(), getSeconds()
+- setFullYear(), setMonth()
 
+# User Events (Event Handlers)
 
+## onclick – user clicks an element
+## onmouseover / onmouseout – mouse enters or leaves
+## onkeydown / onkeyup – key pressed or released
+## onload – page finishes loading
+## onsubmit – form is submitted
+## onchange – input value changes
