@@ -4,3 +4,6 @@
 
 # General
 - MongoDB University - [**MongoDB Overview: Data Modeling & MongoDB**](https://learn.mongodb.com/learn/course/mongodb-overview/mongodb-overview/data-modeling-and-mongodb)
+
+# Mongoose
+https://mongoosejs.com/
