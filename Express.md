@@ -5,6 +5,7 @@
 - [**Parameter Middleware**](https://github.com/travisfont/travisfont/blob/master/Code/JavaScript/Express/Parameter%20Middle.md)
 - Nested Routers
   - mergeParams
+- Node.js Security (Emmanuel Henri) - [**Rate Limiting against DoS Attacks**](https://www.linkedin.com/learning/node-js-security-24512656/rate-limiting-against-dos-attacks?autoplay=true&resume=false) (2025)
 
 ## Middlewares
 - [**Morgan**](https://github.com/expressjs/morgan) (Logging)
