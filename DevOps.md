@@ -1,0 +1,1 @@
+- https://github.com/nyaomaru/changelog-bot
