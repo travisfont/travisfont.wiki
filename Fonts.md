@@ -1,0 +1,2 @@
+- [Fira Code](https://fonts.google.com/specimen/Fira+Code)
+- [Google Sans Flex](https://fonts.google.com/specimen/Google+Sans+Flex)
