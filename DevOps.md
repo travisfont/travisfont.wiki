@@ -4,3 +4,4 @@
 - https://www.linkedin.com/learning/learning-typescript-2/adding-typescript-to-an-existing-application
 - https://www.linkedin.com/learning/learning-typescript-2/type-checking-javascript-files
 - https://www.linkedin.com/learning/learning-typescript-2/adding-type-support-for-native-apis
+- https://www.linkedin.com/learning/typescript-essential-training-14687057/adding-typescript-to-an-existing-solution
