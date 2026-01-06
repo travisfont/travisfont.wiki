@@ -1,0 +1,5 @@
+- Perplexity (Llama, Sonar)
+- GPT-5.2 (OpenAI)
+- Claude Sonnet & Opus (Anthropic)
+- Gemini
+- Grok 4.1 (xAI)
