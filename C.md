@@ -10,3 +10,11 @@
 - https://github.com/wxphp/wxphp
 - https://github.com/reeze/php-ext-embed
 - https://github.com/wxphp/wxphp
+
+# Education
+- Codecademy
+- Coddy
+- Sololearn - [C Introduction](https://www.sololearn.com/en/learn/courses/c-introduction)
+- Sololearn - [C++ Introduction](https://www.sololearn.com/en/learn/courses/c-plus-plus-introduction)
+- Sololearn - [C Intermediate](https://www.sololearn.com/en/learn/courses/c-intermediate)
+- Sololearn - [C++ Intermediate](https://www.sololearn.com/en/learn/courses/c-plus-plus-intermediate)
