@@ -6,6 +6,7 @@
 
 # Class
 ## Partial / Omit
+- https://www.linkedin.com/learning/typescript-essential-training-14687057/extending-and-modifying-existing-types
 
 # Generic
 - https://www.linkedin.com/learning/learning-typescript-2/reusing-common-logic-with-generics
