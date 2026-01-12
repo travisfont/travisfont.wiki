@@ -6,6 +6,7 @@
 
 # Utility Types
 
+## Record
 ## Partial / Omit
 - https://www.linkedin.com/learning/typescript-essential-training-14687057/extending-and-modifying-existing-types
 ## Required
