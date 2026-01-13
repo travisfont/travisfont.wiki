@@ -54,7 +54,10 @@
 
 # Objects
 - W3Schools - [Object Methods and Properties](https://www.w3schools.com/jsref/jsref_obj_object.asp)
-
+## Object Methods
+- Object.keys()
+- Object.values()
+- Object.entries()
 
 # Functions
 - W3Schools - [Function Object Methods & Properties](https://www.w3schools.com/jsref/jsref_obj_function.asp)
