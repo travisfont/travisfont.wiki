@@ -23,7 +23,12 @@
 ## ThisParameterType
 ## OmitThisParameterType
 
-## Mapped (in keyof)
+# Mapped Types (in keyof)
+- https://www.linkedin.com/learning/advanced-typescript-concepts/mapped-types
+
+# Conditional Types
+
+# Template Literal Types
 
 # Generic
 - https://www.linkedin.com/learning/learning-typescript-2/reusing-common-logic-with-generics
