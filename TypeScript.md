@@ -7,11 +7,22 @@
 # Utility Type
 - https://www.linkedin.com/learning/advanced-typescript-concepts/utility-types
 
-## Record
 ## Partial / Omit
 - https://www.linkedin.com/learning/typescript-essential-training-14687057/extending-and-modifying-existing-types
-## Required
 ## Pick
+## Required
+## Readonly
+## Record
+## Exclude
+## Extract
+## NonNullable
+## ReturnTyle
+## InstanceType
+## Parameters
+## ConstructorParameters
+## ThisParameterType
+## OmitThisParameterType
+
 ## Mapped (in keyof)
 
 # Generic
