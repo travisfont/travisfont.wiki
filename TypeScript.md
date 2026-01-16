@@ -5,6 +5,7 @@
 - LinkedIn Learning (Jess Chadwick) - TypeScript Essential Training - [Typeof operator](https://www.linkedin.com/learning/typescript-essential-training-14687057/typeof-operator)
 
 # Utility Type
+- https://www.linkedin.com/learning/advanced-typescript-concepts/utility-types
 
 ## Record
 ## Partial / Omit
