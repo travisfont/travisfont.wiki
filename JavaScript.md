@@ -23,6 +23,7 @@
 
 # Array
 
+- MDN - [Array.isArray()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/isArray)
 - push() / pop() – add/remove end
 - shift() / unshift() – add/remove start
 - splice() – modify array
