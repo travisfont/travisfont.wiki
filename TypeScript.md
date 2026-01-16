@@ -27,6 +27,7 @@
 - https://www.linkedin.com/learning/advanced-typescript-concepts/mapped-types
 
 # Conditional Types
+- https://www.linkedin.com/learning/advanced-typescript-concepts/conditional-types
 
 # Template Literal Types
 
