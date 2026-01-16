@@ -30,6 +30,7 @@
 - https://www.linkedin.com/learning/advanced-typescript-concepts/conditional-types
 
 # Template Literal Types
+- https://www.linkedin.com/learning/advanced-typescript-concepts/template-literal-types
 
 # Generic
 - https://www.linkedin.com/learning/learning-typescript-2/reusing-common-logic-with-generics
