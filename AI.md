@@ -9,3 +9,9 @@
 - https://lovable.dev
 - https://www.cubic.dev
 https://www.sonarsource.com
+
+### Cursor
+- https://cursor.com/docs/get-started/quickstart
+- https://cursor.com/docs/tab/overview
+- https://cursor.com/docs/agent/overview
+- https://cursor.com/docs/cloud-agent
