@@ -4,6 +4,12 @@
 - LinkedIn Learning (Jess Chadwick) - TypeScript Essential Training - [Keyof operator](https://www.linkedin.com/learning/typescript-essential-training-14687057/keyof-operator)
 - LinkedIn Learning (Jess Chadwick) - TypeScript Essential Training - [Typeof operator](https://www.linkedin.com/learning/typescript-essential-training-14687057/typeof-operator)
 
+# Types
+## Any
+- https://www.linkedin.com/learning/advanced-typescript-concepts/using-type-assertion?autoplay=true&resume=false
+## Unknown
+- https://www.linkedin.com/learning/advanced-typescript-concepts/the-unknown-explained?autoplay=true&resume=false
+
 # Utility Type
 - https://www.linkedin.com/learning/advanced-typescript-concepts/utility-types
 
