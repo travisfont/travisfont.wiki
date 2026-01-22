@@ -25,11 +25,14 @@ https://www.sonarsource.com
 > open-source AI coding assistant (terminal-based)
 
 ### Claude Code (Anthropic)
-> AI assistant for coding features powered by Claude AI Model (Sonnet 4.5)
+> Autonomous AI assistant for coding features powered by Claude AI Model (Sonnet 4.5) used for Software engineering tasks, Complex automation workflows for developers, and Batch processing and Scriptable jobs
 - https://claude.com/product/claude-code
 - https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
 - https://plugins.jetbrains.com/plugin/27310-claude-code-beta-
 - https://replit.com/
+
+## Cowork (Anthropic)
+> Autonomous General-Work Agentic Tool that turns Claude into an AI coworker for tasks (addministrative workflows and Productivity tasks (e.g., file organization, data cleanup, document drafting))
 
 ### GitHub Copilot
 - https://github.com/copilot
