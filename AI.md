@@ -12,7 +12,7 @@
 https://www.sonarsource.com
 
 ### Cursor
-> AI-powered code editor (forked from Visual Studio Code)
+> AI-powered code editor (forked from Visual Studio Code) using OpenAI Codex
 - https://cursor.com/docs/get-started/quickstart
 - https://cursor.com/docs/tab/overview
 - https://cursor.com/docs/agent/overview
