@@ -14,7 +14,11 @@ https://www.sonarsource.com
 - https://cursor.com/docs/get-started/quickstart
 - https://cursor.com/docs/tab/overview
 - https://cursor.com/docs/agent/overview
+- https://cursor.com/docs/agent/terminal
+- https://cursor.com/docs/context/commands
+- https://cursor.com/docs/context/rules#rules
 - https://cursor.com/docs/cloud-agent
+
 
 ### GitHub Copilot
 - https://github.com/copilot
