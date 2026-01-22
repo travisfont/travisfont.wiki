@@ -15,3 +15,6 @@ https://www.sonarsource.com
 - https://cursor.com/docs/tab/overview
 - https://cursor.com/docs/agent/overview
 - https://cursor.com/docs/cloud-agent
+
+### GitHub Copilot
+- https://github.com/copilot
