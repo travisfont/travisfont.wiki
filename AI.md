@@ -25,7 +25,11 @@ https://www.sonarsource.com
 > open-source AI coding assistant (terminal-based)
 
 ### Claude Code (Anthropic)
-> AI assistant for coding features powered by Claude AI Model
+> AI assistant for coding features powered by Claude AI Model (Sonnet 4.5)
+- https://claude.com/product/claude-code
+- https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
+- https://plugins.jetbrains.com/plugin/27310-claude-code-beta-
+- https://replit.com/
 
 ### GitHub Copilot
 - https://github.com/copilot
