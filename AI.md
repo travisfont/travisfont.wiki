@@ -4,6 +4,7 @@
 - Claude Sonnet & Opus (Anthropic)
 - Gemini
 - Grok 4.1 (xAI)
+- Codex (OpenAI) -> Powers ChatGPT’s coding features
 
 ## Coding
 - https://lovable.dev
@@ -11,6 +12,7 @@
 https://www.sonarsource.com
 
 ### Cursor
+> AI-powered code editor (forked from Visual Studio Code)
 - https://cursor.com/docs/get-started/quickstart
 - https://cursor.com/docs/tab/overview
 - https://cursor.com/docs/agent/overview
@@ -19,6 +21,11 @@ https://www.sonarsource.com
 - https://cursor.com/docs/context/rules#rules
 - https://cursor.com/docs/cloud-agent
 
+### OpenCode
+> open-source AI coding assistant (terminal-based)
+
+### Claude Code (Anthropic)
+> AI assistant for coding features powered by Claude AI Model
 
 ### GitHub Copilot
 - https://github.com/copilot
