@@ -7,3 +7,6 @@
 - https://www.youtube.com/playlist?list=PLJ1odve0o6dV8x6Zuug7YQsH1uJJLoe9h
 - https://www.youtube.com/watch?v=NExdgX3pydw&pp=ugUEEgJlbg%3D%3D
 - https://www.youtube.com/watch?v=WfyQAEOODjA&pp=0gcJCYcKAYcqIYzv
+- https://docs.retool.com/
+  - https://docs.retool.com/apps/quickstart
+- https://community.retool.com/t/welcome-to-the-retool-community/7
