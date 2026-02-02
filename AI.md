@@ -30,6 +30,7 @@ https://www.sonarsource.com
 - https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
 - https://plugins.jetbrains.com/plugin/27310-claude-code-beta-
 - https://replit.com/
+- https://aicodingdaily.com/article/check-what-mcps-skills-used-claude-code-slash-command
 
 ## Cowork (Anthropic)
 > Autonomous General-Work Agentic Tool that turns Claude into an AI coworker for tasks (addministrative workflows and Productivity tasks (e.g., file organization, data cleanup, document drafting))
