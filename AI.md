@@ -21,6 +21,9 @@ https://www.sonarsource.com
 - https://cursor.com/docs/context/rules#rules
 - https://cursor.com/docs/cloud-agent
 
+### OpenAI Codex
+- https://openai.com/codex/
+
 ### OpenCode
 > open-source AI coding assistant (terminal-based)
 
