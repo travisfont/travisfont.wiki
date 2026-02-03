@@ -13,3 +13,6 @@ Philomatics - [**Use Git Pull Rebase & Avoid Git Pull**](https://www.youtube.com
 - https://www.youtube.com/watch?v=DkWDHzmMvyg
 - https://www.youtube.com/watch?v=WPCxtFkLa7g
 - https://www.youtube.com/watch?v=GytsxgB4-HU
+
+## Blacksmith (GitHub Actions)
+https://www.blacksmith.sh/pricing
