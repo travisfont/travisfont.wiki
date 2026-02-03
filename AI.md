@@ -57,3 +57,9 @@ https://www.sonarsource.com
 # Jetbrains AI
 - https://www.jetbrains.com/ai/
 - https://www.jetbrains.com/ai-ides/
+
+# prompt Engineering (WIP)
+- https://github.com/Piebald-AI/claude-code-system-prompts/blob/main/system-prompts/agent-prompt-agent-creation-architect.md
+- https://github.com/Piebald-AI/claude-code-system-prompts/blob/main/system-prompts/system-prompt-task-management.md
+- **AskUserQuestion Tool**
+- https://github.com/Piebald-AI/claude-code-system-prompts/blob/main/system-prompts/tool-description-exitplanmode.md
