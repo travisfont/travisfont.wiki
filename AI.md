@@ -35,6 +35,15 @@ https://www.sonarsource.com
 - https://replit.com/
 - aicodingdaily.com - [Check What MCPs and Skills Were Used in Last Prompt (Slash Command)](https://aicodingdaily.com/article/check-what-mcps-skills-used-claude-code-slash-command)
 
+### Ralph
+- https://github.com/snarktank/ralph
+- https://x.com/ryancarson/status/2008548371712135632
+- https://www.youtube.com/watch?v=RpvQH0r0ecM
+- https://www.youtube.com/watch?v=w29AE8tFR3Q
+- https://www.aihero.dev/getting-started-with-ralph
+- https://dev.to/sivarampg/the-ralph-wiggum-approach-running-ai-coding-agents-for-hours-not-minutes-57c1
+- https://github.com/michaelshimeles/ralphy
+
 ## Cowork (Anthropic)
 > Autonomous General-Work Agentic Tool that turns Claude into an AI coworker for tasks (addministrative workflows and Productivity tasks (e.g., file organization, data cleanup, document drafting))
 
