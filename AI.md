@@ -44,3 +44,7 @@ https://www.sonarsource.com
 
 # Atlassian Rovo
 - https://www.youtube.com/watch?v=LbEFkTukBqc
+
+# Jetbrains AI
+- https://www.jetbrains.com/ai/
+- https://www.jetbrains.com/ai-ides/
