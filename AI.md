@@ -38,3 +38,6 @@ https://www.sonarsource.com
 ### GitHub Copilot
 - https://github.com/copilot
 - https://docs.github.com/en/copilot/tutorials/copilot-chat-cookbook
+
+# Atlassian Rovo
+- https://www.youtube.com/watch?v=LbEFkTukBqc
