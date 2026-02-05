@@ -38,6 +38,7 @@ https://www.sonarsource.com
 ### Ralph
 - https://github.com/snarktank/ralph
 - https://x.com/ryancarson/status/2008548371712135632
+- Chase AI[Stop Using The Ralph Loop Plugin](https://www.youtube.com/watch?v=yAE3ONleUas) (2026)
 - https://www.youtube.com/watch?v=RpvQH0r0ecM
 - https://www.youtube.com/watch?v=w29AE8tFR3Q
 - https://www.aihero.dev/getting-started-with-ralph
