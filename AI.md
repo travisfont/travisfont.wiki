@@ -60,7 +60,8 @@ https://www.sonarsource.com
 - https://www.jetbrains.com/ai-ides/
 
 # Replit
-- https://replit.com/
+- https://replit.com
+- https://www.youtube.com/@replit
 
 # prompt Engineering (WIP)
 - https://github.com/Piebald-AI/claude-code-system-prompts/blob/main/system-prompts/agent-prompt-agent-creation-architect.md
