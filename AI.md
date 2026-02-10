@@ -11,6 +11,13 @@
 - https://www.cubic.dev
 https://www.sonarsource.com
 
+### AntiGravity
+- Jack Roberts - [**AntiGravity + Stitch builds Insane Websites w/ New Skill**](https://www.youtube.com/watch?v=haBy-Rhkl4g) (2026)
+- https://www.youtube.com/watch?v=mvHGl6zEA3w
+
+### OpenClaw 
+- David Ondrej - [**I made my OpenClaw 10x more Powerful**](https://www.youtube.com/watch?v=cod50CWlZeU) (2025)
+
 ### Cursor
 > AI-powered code editor (forked from Visual Studio Code) using OpenAI Codex
 - https://cursor.com/docs/get-started/quickstart
