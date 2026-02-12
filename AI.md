@@ -39,8 +39,13 @@ https://www.sonarsource.com
 - https://claude.com/product/claude-code
 - https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
 - https://plugins.jetbrains.com/plugin/27310-claude-code-beta-
-- https://replit.com/
 - aicodingdaily.com - [Check What MCPs and Skills Were Used in Last Prompt (Slash Command)](https://aicodingdaily.com/article/check-what-mcps-skills-used-claude-code-slash-command)
+
+#### Replit
+- https://replit.com
+- https://www.youtube.com/watch?v=zbyRuoPNIc8
+- https://www.youtube.com/watch?v=joHMyy-BqPA
+- https://www.youtube.com/watch?v=qE_2Z8ReyWI
 
 ### Ralph
 - https://github.com/snarktank/ralph
