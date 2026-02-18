@@ -1,2 +1,3 @@
 - https://dlt.github.io/blog/posts/introduction-to-postgresql-indexes/
 - https://neon.com
+- Caleb Curry - [**PostgreSQL Introduction: Beginner Crash Course**](https://www.youtube.com/watch?v=bssWKAX74uA) (2024)
