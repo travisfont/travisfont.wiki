@@ -12,6 +12,7 @@
 https://www.sonarsource.com
 
 ### AntiGravity
+- Jack Roberts - [**AntiGravity just became Unstappable w/ OpenClaw V2**](https://www.youtube.com/watch?v=-hYE5U6FGk8) (Feb. 2026)
 - Jack Roberts - [**AntiGravity + Stitch builds Insane Websites w/ New Skill**](https://www.youtube.com/watch?v=haBy-Rhkl4g) (2026)
 - https://www.youtube.com/watch?v=mvHGl6zEA3w
 
