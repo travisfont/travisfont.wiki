@@ -80,3 +80,13 @@
 ## onload – page finishes loading
 ## onsubmit – form is submitted
 ## onchange – input value changes
+
+# Vue
+
+- LinkedIn Learning with Michael Sullivan - [**Learning Vue.js**](https://www.linkedin.com/learning/learning-vue-js-8602681) (2021)
+- LinkedIn Learning with Ray Villalobos - [**Vue.js 3 Essential Training**](https://www.linkedin.com/learning/vue-js-3-essential-training) (2021)
+- LinkedIn Learning with Shaun Wassell - [**Vue.js: Creating and Hosting a Full-Stack Site**](https://www.linkedin.com/learning/paths/explore-web-development-with-vue-js) (2023)
+
+## Nuxt.js
+- https://nuxt.com
+-[** Nuxt in 100 Seconds**](https://www.youtube.com/watch?v=dCxSsr5xuL8)
