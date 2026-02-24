@@ -1,6 +1,19 @@
 - https://github.com/microsoft/calculator
 - https://github.com/ShiqiYu/libfacedetection
 
+C #
+
+## Building a Text Editor (Texce)
+
+- https://viewsourcecode.org/snaptoken/kilo/
+- https://www.youtube.com/watch?v=Y4KkRZ8Ib9o&t=6829s
+- https://www.youtube.com/watch?v=TrR-suFO4to
+- https://www.youtube.com/watch?v=sZa6rfqUjJI
+- https://www.youtube.com/watch?v=OcNxFtQ_SIo
+- https://www.youtube.com/playlist?list=PLpM-Dvs8t0VZVshbPeHPculzFFBdQWIFu
+- https://www.youtube.com/playlist?list=PLZ8rhaKMDZ3nJ9eTNmStfgmGBQicWHw6D
+
+
 # PHP in C++
 - https://github.com/cztomczak/phpdesktop
 - https://github.com/laruence/yaf
