@@ -42,6 +42,10 @@ https://www.sonarsource.com
 - https://plugins.jetbrains.com/plugin/27310-claude-code-beta-
 - aicodingdaily.com - [Check What MCPs and Skills Were Used in Last Prompt (Slash Command)](https://aicodingdaily.com/article/check-what-mcps-skills-used-claude-code-slash-command)
 
+#### Skills
+- Chase AI - [**The New Way to 10x Your Claude Code Skills**](https://www.youtube.com/watch?v=UxfeF4bSBYI) (2026)
+
+
 #### Replit
 - https://replit.com
 - https://www.youtube.com/watch?v=zbyRuoPNIc8
@@ -76,7 +80,8 @@ https://www.sonarsource.com
 - https://replit.com
 - https://www.youtube.com/@replit
 
-# prompt Engineering (WIP)
+# Prompt Engineering (WIP)
+- Confluent Developer - [**Prompt Engineering is dead**](https://www.youtube.com/watch?v=Cs7QiSi8KLY) (2026)
 - https://github.com/Piebald-AI/claude-code-system-prompts/blob/main/system-prompts/agent-prompt-agent-creation-architect.md
 - https://github.com/Piebald-AI/claude-code-system-prompts/blob/main/system-prompts/system-prompt-task-management.md
 - **AskUserQuestion Tool**
