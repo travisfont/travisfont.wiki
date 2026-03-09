@@ -83,6 +83,16 @@
 ## onsubmit – form is submitted
 ## onchange – input value changes
 
+## Testing
+
+### Jest
+
+- TestMu AI - [**Why 70%+ Devs Use Jest for JavaScript Testing in 2025**](https://www.youtube.com/watch?v=r4bLSl_j6yw) (2025)
+
+### Vitest
+
+- Web Dev Simplified - [**Why Vitest Is Better Than Jest**](https://www.youtube.com/watch?v=7f-71kYhK00) (2022)
+
 # Vue
 
 - LinkedIn Learning with Michael Sullivan - [**Learning Vue.js**](https://www.linkedin.com/learning/learning-vue-js-8602681) (2021)
