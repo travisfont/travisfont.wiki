@@ -1,3 +1,5 @@
+- https://2025.stateofjs.com/en-US/features/
+
 # Global Functions
 
 ## parseInt() / parseFloat() – convert strings to numbers
