@@ -86,3 +86,6 @@ https://www.sonarsource.com
 - https://github.com/Piebald-AI/claude-code-system-prompts/blob/main/system-prompts/system-prompt-task-management.md
 - **AskUserQuestion Tool**
 - https://github.com/Piebald-AI/claude-code-system-prompts/blob/main/system-prompts/tool-description-exitplanmode.md
+
+## RAG
+- IBM Technology - [**Is RAG Still Needed: Choosing the Best Approach for LLMs**](https://www.youtube.com/watch?v=UabBYexBD4k) (2026)
