@@ -12,7 +12,13 @@ C #
 - https://www.youtube.com/watch?v=OcNxFtQ_SIo
 - https://www.youtube.com/playlist?list=PLpM-Dvs8t0VZVshbPeHPculzFFBdQWIFu
 - https://www.youtube.com/playlist?list=PLZ8rhaKMDZ3nJ9eTNmStfgmGBQicWHw6D
-
+### WinForms / Visual Studio (Windows-only GUIs in C++/CLI)
+- [C++ GUI: Complete Notepad App – New/Open/Save (Part 1)](https://www.youtube.com/watch?v=QDdcOjiXRu4)
+- [C++ GUI: Simple Notepad Application with Visual Studio](https://www.youtube.com/watch?v=7C25ImY_ihQ)
+### Qt (Cross‑platform C++ GUI)
+- [Qt Tutorial: C++ Notepad App by Derek Banas](https://www.youtube.com/watch?v=I96uPDifZ1w)
+- [Qt C++ GUI Tutorial – Creating a Notepad App by ProgrammingKnowledge](https://www.youtube.com/watch?v=0kNe9aGtsLA)
+- [C++ & Qt Tutorial: Create a Simple Notepad Application by The Qt Developer](https://www.youtube.com/watch?v=ZfCBI9ntG7Q)
 
 # PHP in C++
 - https://github.com/cztomczak/phpdesktop
