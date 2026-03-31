@@ -1,5 +1,6 @@
 - https://github.com/microsoft/calculator
 - https://github.com/ShiqiYu/libfacedetection
+- https://arobenko.github.io/bare_metal_cpp
 
 C #
 
