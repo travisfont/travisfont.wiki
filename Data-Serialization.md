@@ -1,4 +1,6 @@
 # Unique Identifier
+
+- PawelCodeStuff - [**Auto-Increment vs UUID Explained in 5 Minutes**](https://www.youtube.com/watch?v=JbdvmQ_HgJo) (2026)
 - https://bool.dev/blog/detail/unique-id-generation
 - https://www.baeldung.com/java-generating-time-based-uuids
 - https://www.baeldung.com/cs/ulid-vs-uuid
