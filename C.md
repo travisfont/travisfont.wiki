@@ -4,7 +4,7 @@
 
 C#
 
-C++
+## C++
 - CultRepo & CppCon - [**The Story of C++: The World's Most Consequential Programming Language**](https://www.youtube.com/watch?v=lI7tMxzSJ7w) (2026)
 
 ## Building a Text Editor (Texce)
