@@ -1,3 +1,3 @@
 - CodeObscura - [**C# Windows Forms: Build a Minimalist Text Editor in 10 Minutes**](https://www.youtube.com/watch?v=ZvMuoONeXns) (2025) [10:13]
 - https://www.youtube.com/watch?v=snYcPpZT1Gg
-- Atomic Code - [C# Is better than I Thought and Here's Why](https://www.youtube.com/watch?v=4quVQM2QSmc)
+- Atomic Code - [**C# Is better than I Thought and Here's Why**](https://www.youtube.com/watch?v=4quVQM2QSmc)
